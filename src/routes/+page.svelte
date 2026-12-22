@@ -5,7 +5,7 @@
 	import DuckField from '$lib/components/DuckField.svelte';
 </script>
 
-<Seo title="foukalma. | Matěj Foukal on leading teams, data and software" />
+<Seo title="foukalma. | Matěj Foukal on data systems, AI and leading teams" />
 
 <div class="pointer-events-none absolute inset-x-0 top-0 h-[600px] overflow-hidden" aria-hidden="true">
 	<div class="grid-fade absolute inset-0">
@@ -23,7 +23,7 @@
 		Welcome to the Contents of  <span class="font-[Playfair_Display] italic"> Matěj's </span> Mind
 	</h1>
 	<p class="reveal text-foreground mt-6 max-w-lg text-lg leading-relaxed" style="--reveal-delay: 80ms">
-		Team lead, data engineer, and chaotic writer. I manage developers, build data systems, teach AI agents what data means, and write it all down.
+		Data engineer, project manager, antitalent for writing. I build data systems, play with AI, occasionally lead teams and I sometimes write it down.
 	</p>
 	<div class="reveal mt-10 flex flex-wrap items-center justify-center gap-4" style="--reveal-delay: 160ms">
 		<Button href="/blog" class="group">

@@ -3,7 +3,7 @@ export const SITE = {
 	name: 'foukalma.',
 	author: 'Matěj Foukal',
 	description:
-		'Matěj Foukal leads development teams and builds data systems. A blog about data engineering, open data, leading engineers, and career choices.',
+		'Matěj Foukal, data engineer and project manager. A blog about data systems, AI, open data, leading teams, and career choices.',
 	image: '/me.jpg',
 	sameAs: ['https://github.com/MiraZzle', 'https://www.linkedin.com/in/matej-foukal/']
 };

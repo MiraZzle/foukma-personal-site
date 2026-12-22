@@ -2,6 +2,7 @@
 	import BlogPost from '$lib/components/BlogPost.svelte';
 	import BlogP from '$lib/components/BlogP.svelte';
 	import BlogH2 from '$lib/components/BlogH2.svelte';
+	import BlogList from '$lib/components/BlogList.svelte';
 	import meta from '$lib/posts/becoming-a-yes-man.json';
 </script>
 
@@ -56,14 +57,14 @@
 
 	<BlogP>I said yes to:</BlogP>
 
-	<ul class="text-muted-foreground my-4 list-disc pl-6 text-base leading-relaxed">
+	<BlogList>
 		<li>a random hackathon that opened up a new chapter in my life</li>
 		<li>meeting new people I would normally avoid</li>
 		<li>taking part in an angel investing club</li>
 		<li>pitching ideas in front of VC funds</li>
 		<li>projects that felt slightly out of reach</li>
     <li>joining the University of Passau</li>
-	</ul>
+	</BlogList>
 
 	<BlogP>Each time, I felt that same hesitation. That same voice saying, "You're not ready."</BlogP>
 
