@@ -31,7 +31,7 @@ export const work: Entry[] = [
   },
   {
     period: "03/2026 – Present",
-    role: "Co-founder",
+    role: "Product Owner and Team Lead",
     org: "Nomox",
     company: "Nomox",
     logo: "/logos/nomox_logo.svg",

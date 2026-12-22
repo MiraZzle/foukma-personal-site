@@ -8,7 +8,7 @@
 
 <Seo
 	title="foukalma. | work"
-	description="Work and education: leading a development team at Second Foundation, co-founder of Nomox, previously Oracle Cloud Infrastructure. Charles University (Matfyz)."
+	description="Work and education: leading a development team at Second Foundation, product owner and team lead at Nomox, previously Oracle Cloud Infrastructure. Charles University (Matfyz)."
 	type="profile"
 />
 
